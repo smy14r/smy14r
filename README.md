@@ -6,6 +6,12 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Software_Engineering-1D4ED8?style=flat-square" alt="Software Engineering">
+  <img src="https://img.shields.io/badge/AI_Systems-0F766E?style=flat-square" alt="AI Systems">
+  <img src="https://img.shields.io/badge/Research-6D28D9?style=flat-square" alt="Research">
+</p>
+
+<p align="center">
   <em>Reliable AI. Reproducible research. Resilient systems.</em>
 </p>
 
