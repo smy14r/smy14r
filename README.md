@@ -6,6 +6,12 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Software_Engineering-1E3A5F?style=flat-square" alt="Software Engineering">
+  <img src="https://img.shields.io/badge/AI_Systems-166534?style=flat-square" alt="AI Systems">
+  <img src="https://img.shields.io/badge/Research-9F1239?style=flat-square" alt="Research">
+</p>
+
+<p align="center">
   <em>Reliable AI. Reproducible research. Resilient systems.</em>
 </p>
 
@@ -58,10 +64,10 @@ I build and evaluate AI systems, with a focus on grounded retrieval, tool-using 
 
 | Area | Technologies & methods |
 | --- | --- |
-| **Languages** | Python · Java |
-| **AI & retrieval** | PyTorch · LangGraph · RAG · LLM evaluation · MCP · Neo4j |
-| **Backend & data** | Spring Boot · FastAPI · PostgreSQL · MongoDB · Apache Kafka · SQLite |
-| **Engineering & testing** | Maven · JUnit · Testcontainers · Docker · Kubernetes · CI/CD |
+| ![Languages](https://img.shields.io/badge/Languages-1E3A5F?style=flat-square) | Python · Java |
+| ![AI & retrieval](https://img.shields.io/badge/AI_%26_retrieval-166534?style=flat-square) | PyTorch · LangGraph · RAG · LLM evaluation · MCP · Neo4j |
+| ![Backend & data](https://img.shields.io/badge/Backend_%26_data-9F1239?style=flat-square) | Spring Boot · FastAPI · PostgreSQL · MongoDB · Apache Kafka · SQLite |
+| ![Engineering & testing](https://img.shields.io/badge/Engineering_%26_testing-475569?style=flat-square) | Maven · JUnit · Testcontainers · Docker · Kubernetes · CI/CD |
 
 ## Background
 
